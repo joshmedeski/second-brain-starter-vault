@@ -1,0 +1,9 @@
+views:
+  - type: map
+    name: Map
+    filters:
+      and:
+        - areas.contains(link("Coffee"))
+        - "!coordinates.isEmpty()"
+    center: ""
+    coordinates: note.coordinates

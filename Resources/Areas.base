@@ -1,0 +1,9 @@
+filters:
+  and:
+    - file.folder.contains("Areas")
+views:
+  - type: cards
+    name: Area Cards
+    cardSize: 380
+    image: note.cover
+    imageAspectRatio: 0.55
